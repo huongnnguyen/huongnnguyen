@@ -26,13 +26,13 @@
 <br><br>
 
 **🌼 Languages**<br>
-`C` `Java` `Python` `JavaScript` `SQL` `R` `x86 & ARM64 Assembly`
+`C` `Python` `Java` `x86 & ARM64 Assembly` `JavaScript` `SQL` `R (tidyverse)`
 
 **🌷 Frameworks & Databases**<br>
-`Spring Boot` `JPA / Hibernate` `REST APIs` `Node.js` `React Native` `PostgreSQL` `H2`
+`Spring Boot` `JPA / Hibernate` `REST APIs` `Node.js` `React Native` `PostgreSQL`
 
 **🧺 Tools & Systems**<br>
-`Linux` `Git` `GDB` `Valgrind` `Make` `Gradle` `Bash` `Docker`
+`Linux` `Bash` `Git` `GitLab` `GDB` `Valgrind` `Make` `Docker` `Kubernetes` `Helm` `GCP (GKE)` `Gradle`
 
 <br>
 
