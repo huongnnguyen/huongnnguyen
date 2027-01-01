@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet><style>body{margin:0;background:#f6f8fa;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:#1f2328}a{color:#0969da;text-decoration:none}a:hover{text-decoration:underline}</style></helmet>
+<div style="max-width:860px;margin:32px auto;padding:0 16px;display:flex;flex-direction:column;gap:12px">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+    <span style="font-size:13px;color:#59636e">README.md preview · {{ status }}</span>
+    <button onClick="{{ copy }}" style="font:inherit;font-size:13px;padding:5px 12px;border:1px solid #d1d9e0;border-radius:6px;background:#fff;cursor:pointer;white-space:nowrap;flex-shrink:0">{{ copyLabel }}</button>
+  </div>
+  <div style="background:#fff;border:1px solid #d1d9e0;border-radius:6px;padding:32px 40px;font-size:16px;line-height:1.5">
+    <div style="text-align:center">
+      <sc-if value="{{ hasBanner }}" hint-placeholder-val="{{ false }}">
+        <div role="img" aria-label="Huong Nguyen — contribution graph" style="width:100%;aspect-ratio:840/250;border-radius:16px;background:#fbf7ef center/100% 100% no-repeat;background-image:{{ bannerBg }}"></div>
+      </sc-if>
+      <sc-if value="{{ noBanner }}" hint-placeholder-val="{{ true }}">
+        <div style="width:100%;aspect-ratio:840/250;border-radius:16px;background:#fbf7ef"></div>
+      </sc-if>
+      <p style="margin:16px 0 0"><sub style="font-size:.8em"><a href="https://huongnnguyen.github.io">huongnnguyen.github.io</a></sub></p>
+    </div>
+    <a href="https://github.com/huongnnguyen/corral" style="display:block;margin:32px 0 12px">
+      <sc-if value="{{ hasCard }}" hint-placeholder-val="{{ false }}">
+        <div role="img" aria-label="corral — A tiny container runtime, built from scratch" style="width:100%;aspect-ratio:840/160;background:center/100% 100% no-repeat;background-image:{{ cardBg }}"></div>
+      </sc-if>
+      <sc-if value="{{ noCard }}" hint-placeholder-val="{{ true }}">
+        <div style="width:100%;aspect-ratio:840/160;border-radius:16px;background:#fbf7ef"></div>
+      </sc-if>
+    </a>
+    <sc-if value="{{ hasCard }}" hint-placeholder-val="{{ false }}">
+      <div role="img" aria-label="PintOS — An OS kernel, code kept private" style="width:100%;aspect-ratio:840/160;margin-bottom:24px;background:center/100% 100% no-repeat;background-image:{{ pintosBg }}"></div>
+    </sc-if>
+    <sc-if value="{{ noCard }}" hint-placeholder-val="{{ true }}">
+      <div style="width:100%;aspect-ratio:840/160;margin-bottom:24px;border-radius:16px;background:#fbf7ef"></div>
+    </sc-if>
+    <p style="margin:0 0 16px"><strong>🌼 Languages</strong><br><span style="display:inline-flex;flex-wrap:wrap;gap:4px;margin-top:2px"><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">C</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">Java</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">Python</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">JavaScript</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">SQL</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">R</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">x86 &amp; ARM64 Assembly</code></span></p>
+    <p style="margin:0 0 16px"><strong>🌷 Frameworks &amp; Databases</strong><br><span style="display:inline-flex;flex-wrap:wrap;gap:4px;margin-top:2px"><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">Spring Boot</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">JPA / Hibernate</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">REST APIs</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">Node.js</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">React Native</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">PostgreSQL</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">H2</code></span></p>
+    <p style="margin:0 0 16px"><strong>🧺 Tools &amp; Systems</strong><br><span style="display:inline-flex;flex-wrap:wrap;gap:4px;margin-top:2px"><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">Linux</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">Git</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">GDB</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">Valgrind</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">Make</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">Gradle</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">Bash</code><code style="font:85% ui-monospace,monospace;padding:.2em .4em;background:#eff1f3;border-radius:6px">Docker</code></span></p>
+    <div style="text-align:center;margin-top:40px;font-size:.8em">Austin, TX 🌻</div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;animation&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;sweep&quot;,&quot;pulse&quot;,&quot;static&quot;],&quot;default&quot;:&quot;sweep&quot;,&quot;tsType&quot;:&quot;'sweep'|'pulse'|'static'&quot;,&quot;section&quot;:&quot;Banner&quot;},&quot;speed&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;min&quot;:2,&quot;max&quot;:14,&quot;step&quot;:0.5,&quot;unit&quot;:&quot;s&quot;,&quot;default&quot;:6,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Banner&quot;},&quot;theme&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;light&quot;,&quot;dark&quot;],&quot;default&quot;:&quot;light&quot;,&quot;tsType&quot;:&quot;'light'|'dark'&quot;,&quot;section&quot;:&quot;Banner&quot;}}">
+const LEVELS_DARK = ['#2a3027','#0e4429','#006d32','#26a641','#39d353'];
+const LEVELS_LIGHT = ['#efe6d6','#9be9a8','#40c463','#30a14e','#216e39'];
+function buildSvg(weeks, { dark, mode, dur, total }) {
+  const P = dark ? { bg:'#1c201b', t:'#ecebe4', s:'#9a9886', g:LEVELS_DARK } : { bg:'#fbf7ef', t:'#3b3a33', s:'#8a8574', g:LEVELS_LIGHT };
+  const cell=11, gap=3, W=840, gw=weeks.length*(cell+gap)-gap, x0=(W-gw)/2, y0=128, f='ui-monospace,SFMono-Regular,Menlo,Consolas,monospace';
+  let cells='';
+  weeks.forEach((wk,c)=>wk.forEach(d=>{
+    const fill=P.g[d.level], x=x0+c*(cell+gap), y=y0+d.weekday*(cell+gap);
+    let anim='';
+    if (d.level && mode==='sweep') {
+      const b=(c*(dur*0.5/weeks.length)+d.weekday*0.03).toFixed(2);
+      anim=`<animate attributeName="fill" values="${P.g[0]};${fill};${fill};${P.g[0]}" keyTimes="0;0.12;0.8;1" dur="${dur}s" begin="${b}s" repeatCount="indefinite"/>`;
+    } else if (d.level && mode==='pulse') {
+      const b=(((c*7+d.weekday)*37)%100/100*dur).toFixed(2);
+      anim=`<animate attributeName="opacity" values="1;0.45;1" dur="${dur}s" begin="${b}s" repeatCount="indefinite"/>`;
+    }
+    cells+=`<rect x="${x}" y="${y}" width="${cell}" height="${cell}" rx="2.5" fill="${d.level&&mode==='sweep'?P.g[0]:fill}">${anim}</rect>`;
+  }));
+  const sub = total!=null ? `${total} contributions in the last year` : 'portfolio · huongnnguyen.github.io';
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} 250" width="${W}" height="250"><rect width="${W}" height="250" rx="16" fill="${P.bg}"/><circle cx="770" cy="50" r="14" fill="#f5c26b">${mode==='static'?'':'<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3s" repeatCount="indefinite"/>'}</circle><text x="${W/2}" y="68" text-anchor="middle" fill="${P.t}" font-family="${f}" font-size="36" font-weight="700">Hello! I'm Huong</text><text x="${W/2}" y="100" text-anchor="middle" fill="${P.s}" font-family="${f}" font-size="15">${sub}</text>${cells}</svg>`;
+}
+function buildCard({ dark = false, kind = 'corral' } = {}) {
+  const P = dark
+    ? { bg: '#1c201b', bd: '#2f362c', t: '#ecebe4', s: '#a9a796', tag: '#2a3027', tagT: '#9be9a8', fence: '#6b5a44', g: '#26a641', g2: '#006d32', g3: '#0e4429' }
+    : { bg: '#fbf7ef', bd: '#eadfca', t: '#3b3a33', s: '#6f6a5a', tag: '#e9f5e1', tagT: '#2f7a3d', fence: '#c9a77c', g: '#40c463', g2: '#9be9a8', g3: '#d8efcf' };
+  const f = 'ui-monospace,SFMono-Regular,Menlo,Consolas,monospace';
+  const C = kind === 'corral'
+    ? { name: 'corral', w: 106, l1: 'A tiny container runtime, built from scratch.', l2: "There's an escape room inside. Can you break out?", corner: '→' }
+    : { name: 'PintOS', w: 106, l1: 'Unix-like OS subsystems with scheduling, 13+ user', l2: 'syscalls, virtual memory, and a multi-level,', l3: 'multi-threaded file system. Built in a team of 3.', corner: 'private' };
+  let art = '';
+  if (kind === 'corral') {
+    for (let i = 0; i < 9; i++) art += `<rect x="${600 + i * 22}" y="92" width="8" height="40" rx="2" fill="${P.fence}"/>`;
+    art += `<rect x="596" y="102" width="192" height="6" rx="2" fill="${P.fence}"/><rect x="596" y="118" width="192" height="6" rx="2" fill="${P.fence}"/>`;
+    const sprout = (x) => `<path d="M${x} 132 v-10 M${x} 124 q-7 -2 -8 -9 q7 1 8 9 M${x} 124 q7 -2 8 -9 q-7 1 -8 9" stroke="${P.g}" stroke-width="2" fill="${P.g}" stroke-linecap="round"/>`;
+    art += sprout(700) + sprout(740);
+  } else {
+    art += `<rect x="580" y="78" width="224" height="62" rx="8" fill="none" stroke="${P.bd}" stroke-width="2"/>`;
+    art += `<circle cx="594" cy="90" r="3" fill="${P.bd}"/><circle cx="604" cy="90" r="3" fill="${P.bd}"/><circle cx="614" cy="90" r="3" fill="${P.bd}"/>`;
+    art += `<text x="592" y="112" fill="${P.s}" font-family="${f}" font-size="11">$ make check</text>`;
+    art += `<text x="592" y="129" fill="${P.tagT}" font-family="${f}" font-size="11" font-weight="700">All tests passed.</text>`;
+  }
+  const tagX = 36 + C.w;
+  const corner = C.corner === '→'
+    ? `<text x="804" y="58" text-anchor="end" fill="${P.s}" font-family="${f}" font-size="20">→</text>`
+    : `<rect x="726" y="38" width="78" height="24" rx="12" fill="none" stroke="${P.bd}" stroke-width="2"/><text x="765" y="55" text-anchor="middle" fill="${P.s}" font-family="${f}" font-size="12">private</text>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 160" width="840" height="160">
+<rect x="1" y="1" width="838" height="158" rx="16" fill="${P.bg}" stroke="${P.bd}" stroke-width="2"/>
+<text x="36" y="58" fill="${P.t}" font-family="${f}" font-size="26" font-weight="700">${C.name}</text>
+<rect x="${tagX}" y="38" width="30" height="24" rx="12" fill="${P.tag}"/><text x="${tagX + 15}" y="55" text-anchor="middle" fill="${P.tagT}" font-family="${f}" font-size="13" font-weight="700">C</text>
+${C.l3 ? `<text x="36" y="88" fill="${P.s}" font-family="${f}" font-size="15">${C.l1}</text><text x="36" y="110" fill="${P.s}" font-family="${f}" font-size="15">${C.l2}</text><text x="36" y="132" fill="${P.s}" font-family="${f}" font-size="15">${C.l3}</text>` : `<text x="36" y="94" fill="${P.s}" font-family="${f}" font-size="15">${C.l1}</text><text x="36" y="118" fill="${P.s}" font-family="${f}" font-size="15">${C.l2}</text>`}
+${art}${corner}
+</svg>`;
+}
+class Component extends DCLogic {
+  state = { copied:false, bannerSrc:'', weeks:null, total:null, status:'loading your contributions…' };
+  async componentDidMount() {
+    try {
+      const r = await fetch('https://github-contributions-api.jogruber.de/v4/huongnnguyen?y=last');
+      const j = await r.json();
+      const days = j.contributions;
+      const weeks = []; let wk = [];
+      days.forEach(d => { const wd = new Date(d.date+'T00:00:00').getDay(); if (wd===0 && wk.length) { weeks.push(wk); wk=[]; } wk.push({ level:d.level, weekday:wd }); });
+      if (wk.length) weeks.push(wk);
+      this.setState({ weeks, total: j.total?.lastYear ?? days.reduce((a,d)=>a+d.count,0), status:'live data from github.com/huongnnguyen' }, () => this.rebuild());
+    } catch (e) {
+      const weeks = Array.from({length:53},(_,c)=>Array.from({length:7},(_,w)=>({ level: ((c*7+w)*31)%9<4 ? ((c+w)%4)+1 : 0, weekday:w })));
+      this.setState({ weeks, status:'sample data (couldn’t reach github)' }, () => this.rebuild());
+    }
+  }
+  componentDidUpdate(prev) {
+    const p = this.props, q = prev;
+    if (p.theme!==q.theme || p.animation!==q.animation || p.speed!==q.speed) this.rebuild();
+  }
+  rebuild() {
+    if (!this.state.weeks) return;
+    const svg = buildSvg(this.state.weeks, { dark:(this.props.theme??'light')==='dark', mode:this.props.animation??'sweep', dur:this.props.speed??6, total:this.state.total });
+    if (this.state.bannerSrc) URL.revokeObjectURL(this.state.bannerSrc);
+    if (this.state.cardSrc) URL.revokeObjectURL(this.state.cardSrc);
+    if (this.state.pintosSrc) URL.revokeObjectURL(this.state.pintosSrc);
+    const dk = (this.props.theme??'light')==='dark';
+    const card = buildCard({ dark:dk });
+    const pin = buildCard({ dark:dk, kind:'pintos' });
+    this.setState({ pintosSrc: URL.createObjectURL(new Blob([pin],{type:'image/svg+xml'})), cardSrc: URL.createObjectURL(new Blob([card],{type:'image/svg+xml'})), bannerSrc: URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'})) });
+  }
+  renderVals() {
+    return {
+      bannerSrc: this.state.bannerSrc,
+      hasBanner: !!this.state.bannerSrc,
+      pintosBg: this.state.pintosSrc ? `url(${this.state.pintosSrc})` : 'none',
+      cardBg: this.state.cardSrc ? `url(${this.state.cardSrc})` : 'none',
+      bannerBg: this.state.bannerSrc ? `url(${this.state.bannerSrc})` : 'none',
+      hasCard: !!this.state.cardSrc,
+      noCard: !this.state.cardSrc,
+      noBanner: !this.state.bannerSrc,
+      status: this.state.status,
+      copyLabel: this.state.copied ? 'copied ✓' : 'copy markdown',
+      copy: async () => {
+        const md = await (await fetch('./README.md')).text();
+        await navigator.clipboard.writeText(md);
+        this.setState({ copied:true });
+        setTimeout(()=>this.setState({ copied:false }),1500);
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>
